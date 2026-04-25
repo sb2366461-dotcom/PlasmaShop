@@ -139,13 +139,13 @@ default_config = {
         "tula": "Тула"
     },
     "crypto_wallets": {
-        "BTC": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
-        "ETH": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb0",
-        "USDT_TRC20": "TXmhYkHrVJ3LqLqLqLqLqLqLqLqLqLqL",
-        "USDT_ERC20": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb0",
-        "DOGE": "D9LqLqLqLqLqLqLqLqLqLqLqLqLqLqLqL",
-        "LTC": "LTC1q0q0q0q0q0q0q0q0q0q0q0q0q0q0q0q",
-        "TRX": "TXmhYkHrVJ3LqLqLqLqLqLqLqLqLqLqL"
+        "BTC": "bc1q5wh8l6fkrrypejstpypp4g0t3ek574thv6mqd2",
+        "ETH": "0xDbbDBc2A3c1eeaeb2Db60Ead86566a9b1678B927",
+        "USDT_TRC20": "TX16rAMJzFeVZ1AEY64Rq4nL2joSEgpFqM",
+        "USDT_ERC20": "0xDbbDBc2A3c1eeaeb2Db60Ead86566a9b1678B927",
+        "DOGE": "D7WKbTFbCGUKhakHtHEJ9Xpd3GGnKqwTES",
+        "LTC": "ltc1qfnmf9eh4xkl98zhamd9387r040dgqyf5mlnw2q",
+        "TRX": "TX16rAMJzFeVZ1AEY64Rq4nL2joSEgpFqM"
     }
 }
 
